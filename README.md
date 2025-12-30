@@ -1,6 +1,6 @@
 # 🎥 VideoRAG-AI: Video Knowledge RAG Agent
 
-VideoRAG-AI is a powerful Retrieval-Augmented Generation (RAG) agent that allows you to "talk" to your videos. It transcribes video content, indexes it using vector embeddings, and enables natural language querying with precise timestamped citations and a synchronized video player.
+VideoRAG-AI is a Retrieval-Augmented Generation (RAG) agent that allows you to "talk" to your videos. It transcribes video content, indexes it using vector embeddings, and enables natural language querying with precise timestamped citations and a synchronized video player.
 
 ## 🚀 Features
 
@@ -78,4 +78,4 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the LICENSE file for details.
+
