@@ -1,0 +1,60 @@
+QUESTIONS TO ASK IN THE VIDEO RAG APP
+=====================================
+
+Copy and paste these questions into the chat interface at http://localhost:8501
+
+BASIC QUESTIONS:
+---------------
+What is an API?
+What does API stand for?
+How would you define an API in simple terms?
+
+HOW APIS WORK:
+--------------
+How does an API work?
+What is the role of an API in communication between systems?
+How does data get from one place to another using APIs?
+What does an API do when it receives a request?
+
+RESTAURANT ANALOGY:
+-------------------
+How is an API like a waiter in a restaurant?
+In the restaurant analogy, what does the kitchen represent?
+What does the menu represent in the API restaurant analogy?
+Explain the API using the waiter example from the video.
+
+REAL-WORLD APPLICATIONS:
+------------------------
+What are some examples of how APIs are used in everyday life?
+How do APIs enable us to book flights online?
+How do APIs help us make reservations?
+What makes it possible to place orders online using APIs?
+
+CONCEPTUAL QUESTIONS:
+--------------------
+Why are APIs important for connectivity?
+What role do APIs play in the interactivity we expect from technology?
+How do APIs make instant connectivity possible?
+What happens behind the scenes when we use apps and websites?
+
+TECHNICAL QUESTIONS:
+--------------------
+What are the components of an API according to the textbook definition?
+What protocols and tools are part of an API?
+How do different devices and applications connect with each other?
+What is the "unsung hero" of our connected world?
+
+COMPARISON QUESTIONS:
+--------------------
+How does an API act as a messenger?
+What is the relationship between APIs and the systems they connect?
+How do APIs enable different applications to work together?
+What would happen if APIs didn't exist?
+
+SPECIFIC VIDEO CONTENT:
+-----------------------
+What does the video say about the textbook definition of an API?
+According to the video, what makes APIs the "engine under the hood"?
+What examples of API usage does the video mention?
+How does the video explain the request-response cycle of an API?
+

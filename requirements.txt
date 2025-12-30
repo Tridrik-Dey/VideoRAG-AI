@@ -1,0 +1,11 @@
+streamlit
+ffmpeg-python
+faster-whisper
+sentence-transformers
+faiss-cpu
+numpy
+openai
+python-dotenv
+tqdm
+tf-keras
+static-ffmpeg
